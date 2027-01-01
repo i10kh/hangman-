@@ -1,3 +1,5 @@
+
+
 # Hangman in C++
 
 A single-player Hangman game that runs in the terminal. The computer picks a random 14-letter word from `words.txt`, and you guess it one letter at a time.
@@ -25,7 +27,9 @@ You need a C++ compiler such as `g++` (MinGW on Windows). Make sure `words.txt` 
 ```bash
 g++ main.cpp -o hangman
 ./hangman
+```
 
+In Windows PowerShell, run `.\hangman` instead.
 
 ## How to Play
 
