@@ -25,3 +25,24 @@ You need a C++ compiler such as `g++` (MinGW on Windows). Make sure `words.txt` 
 ```bash
 g++ main.cpp -o hangman
 ./hangman
+
+
+## How to Play
+
+1. Start the program — a random 14-letter word is chosen automatically.
+2. Guess one lowercase letter at a time.
+3. Reveal the whole word before the drawing is complete to win. Six wrong guesses and the game is over.
+
+## Limitations
+
+- Guesses are case-sensitive (use lowercase letters).
+- Only single words with exact length 14 are loaded from `words.txt`.
+- Running the executable from a different directory than `words.txt` will trigger a file-not-found error.
+
+## What I Practised
+
+File I/O (`<fstream>`), random number generation (`<cstdlib>`, `<ctime>`), loops, strings, vectors, functions, and header files.
+
+## Credits
+
+Based on [codingcleverly/hangman_game](https://github.com/codingcleverly/hangman_game).
