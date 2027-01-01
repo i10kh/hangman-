@@ -7,11 +7,7 @@ using namespace std;
 int main(){
     greet();
 
-    string word;cout<<"enter the word: ";
-    cin>>word;
-    if(word.length()>14){
-        cout<<"\nexceeds the limit bye bye";exit(0);   
-    }
+    string word = getRandomWord("words.txt", 14);
     string ans(word.length(), '_');
 
     int misses=0;
