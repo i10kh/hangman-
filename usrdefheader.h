@@ -2,6 +2,31 @@
 #include<vector>
 using namespace std;
 
+inline string getRandomWord(const string& filename, int length=14){
+  ifstream file(filename);
+    if (!file) {
+        cout << "\nError: Could not open " << filename << "! Make sure it is in the same folder.\n";
+        exit(1);
+    }
+
+    vector<string> wordList;
+    string temp;
+    while (file >> temp) {
+        if (temp.length() == length) {
+            wordList.push_back(temp);
+        }
+    }
+    file.close();
+
+    if (wordList.empty()) {
+        cout << "\nError: No " << length << "-letter words found in " << filename << "!\n";
+        exit(1);
+    }
+
+    srand(static_cast<unsigned int>(time(0)));
+    return wordList[rand() % wordList.size()];
+}
+
 inline void greet(){
     cout<<"====================\n";
     cout<<"HANGMAN :3\n";
@@ -98,5 +123,6 @@ inline void end(string ans,string word){
   }
   else{
     cout<<"\nXD you lose , pack it up ";
+    cout << "The word was: " << word << "\n";
   }
 }
